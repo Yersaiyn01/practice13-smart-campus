@@ -1,0 +1,5 @@
+$ # new test file run against BASELINE controller.py (main, 89e09a9)
+FAIL: test_121_minutes_gets_specific_message (test_duration_feedback.DurationFeedback.test_121_minutes_gets_specific_message)
+AssertionError: False is not true : Unavailable — start must be after 09:00, duration 1–120 minutes, room unblocked, with no overlap.
+Ran 7 tests in 0.001s
+FAILED (failures=1)

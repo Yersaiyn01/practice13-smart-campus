@@ -1,0 +1,15 @@
+Baseline commit: 89e09a9501ba6fe6c63e185d58c256d2fe423718
+$ python3 -m unittest -v test_final.py test_ui.py
+test_T35 (test_final.Regression.test_T35) ... ok
+test_T36 (test_final.Regression.test_T36) ... ok
+test_switch_empty_and_recovery (test_ui.UIIntegration.test_switch_empty_and_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 0.599s
+
+OK
+$ cd initial && python3 -m unittest -v test_booking.py
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
