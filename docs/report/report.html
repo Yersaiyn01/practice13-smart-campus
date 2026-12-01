@@ -64,7 +64,7 @@ ul{margin:0 0 2.5mm;padding-left:5mm} li{margin:.6mm 0}
     <div class="step"><b>Issue</b><span>#1, #2</span></div>
     <div class="step"><b>Branch</b><span>fix/duration-feedback</span></div>
     <div class="step"><b>Commits</b><span>1d68552 · f71a815</span></div>
-    <div class="step"><b>Pull request</b><span>→ main</span></div>
+    <div class="step"><b>Pull request</b><span>#3 → main</span></div>
     <div class="step"><b>Reviewer</b><span>teammate (pending)</span></div>
     <div class="step"><b>Tests</b><span>58 + 4 OK</span></div>
   </div>
@@ -74,7 +74,7 @@ ul{margin:0 0 2.5mm;padding-left:5mm} li{margin:.6mm 0}
     <div>Student ID</div><div>24B031877</div>
     <div>Practice time</div><div>Wednesday, 8:00–11:00</div>
     <div>Date</div><div>1 December 2026</div>
-    <div>Repository</div><div class="mono">practice13-smart-campus</div>
+    <div>Repository</div><div class="mono">github.com/Yersaiyn01/practice13-smart-campus</div>
     <div>Baseline commit</div><div class="mono">89e09a9501ba6fe6c63e185d58c256d2fe423718 (main)</div>
     <div>Head of PR branch</div><div class="mono">f71a8151dadfd86c7557d3b37a6d6bd20a1aadbe</div>
     <div>AI tool</div><div>Claude Code (desktop app) · model Claude Opus 5.5 (<code>claude-opus-5-5</code>)</div>
@@ -96,12 +96,12 @@ ul{margin:0 0 2.5mm;padding-left:5mm} li{margin:.6mm 0}
   <table>
     <tr><th style="width:24%">Step</th><th>Reference</th><th style="width:16%">Status</th></tr>
     <tr><td>Repository + baseline</td><td class="mono">main @ 89e09a9 — README, .gitignore</td><td><span class="pill ok">Done</span></td></tr>
-    <tr><td>Issue #1 (feedback)</td><td>docs/issue-1.md — labels bug, ux, AC6</td><td><span class="pill ok">Written</span></td></tr>
-    <tr><td>Issue #2 (regression test)</td><td>docs/issue-2.md — labels test, AC2</td><td><span class="pill ok">Written</span></td></tr>
+    <tr><td>Issue #1 (feedback)</td><td><span class="mono">Yersaiyn01/practice13-smart-campus/issues/1</span> — bug, ux, AC6</td><td><span class="pill ok">Open</span></td></tr>
+    <tr><td>Issue #2 (regression test)</td><td><span class="mono">Yersaiyn01/practice13-smart-campus/issues/2</span> — test, AC2</td><td><span class="pill ok">Open</span></td></tr>
     <tr><td>Feature branch</td><td class="mono">fix/duration-feedback</td><td><span class="pill ok">Done</span></td></tr>
     <tr><td>Commits</td><td class="mono">1d68552 fix(controller) … (#1)<br>f71a815 test: … (#2)</td><td><span class="pill ok">Done</span></td></tr>
     <tr><td>Tests before / after</td><td>docs/evidence/01, 03, 04</td><td><span class="pill ok">Pass</span></td></tr>
-    <tr><td>Pull request</td><td>docs/pull-request.md (description ready)</td><td><span class="pill warn">To open on GitHub</span></td></tr>
+    <tr><td>Pull request</td><td><span class="mono">Yersaiyn01/practice13-smart-campus/pull/3</span></td><td><span class="pill ok">Open</span></td></tr>
     <tr><td>Human review</td><td>Teammate — section 06</td><td><span class="pill warn">Pending</span></td></tr>
     <tr><td>AI review (3 roles)</td><td>docs/ai-review-log.md — 8 findings</td><td><span class="pill ok">Done</span></td></tr>
     <tr><td>Merge</td><td>Blocked by the review gate</td><td><span class="pill bad">No merge yet</span></td></tr>
@@ -221,6 +221,7 @@ Ran 7 tests — FAILED (failures=1)</pre>
   <h2><span class="n">05</span>Open a pull request</h2>
   <table>
     <tr><th style="width:22%">Field</th><th>Value</th></tr>
+    <tr><td>PR</td><td class="mono">github.com/Yersaiyn01/practice13-smart-campus/pull/3</td></tr>
     <tr><td>Title</td><td>Explain &gt;120-minute duration in availability feedback</td></tr>
     <tr><td>Base ← head</td><td class="mono">main ← fix/duration-feedback</td></tr>
     <tr><td>Linked issues</td><td>Closes #1, Closes #2</td></tr>
@@ -314,7 +315,7 @@ Ran 7 tests — FAILED (failures=1)</pre>
     <tr><td>Reviewer questions answered</td><td><span class="pill warn">Waiting for review</span></td></tr>
     <tr><td>Human reviewer approved</td><td><span class="pill warn">Not yet</span></td></tr>
   </table>
-  <div class="note"><b>Decision: NO MERGE (yet).</b> The blocker is the missing human approval. Next steps: (1) the teammate reviews and leaves ≥ 2 comments; (2) the author replies or pushes fixes and re-runs the tests; (3) after approval, squash-merge into <code>main</code>, which closes #1 and #2, and record the final commit.</div>
+  <div class="note"><b>Decision: NO MERGE (yet).</b> The blocker is the missing human approval. Next steps: (1) the teammate reviews and leaves ≥ 2 comments; (2) the author replies or pushes fixes and re-runs the tests; (3) after approval, squash-merge PR #3 into <code>main</code>, which closes #1 and #2, and record the final commit.</div>
   <h3>Final commit history (branch)</h3>
 <pre>f71a815 test: add 121/120/0-minute duration regression tests (#2)
 1d68552 fix(controller): explain &gt;120-minute duration in feedback (#1)
@@ -338,7 +339,7 @@ Ran 7 tests — FAILED (failures=1)</pre>
     <tr><td>Test table: expected vs observed</td><td>Section 04</td></tr>
     <tr><td>AI review log, background-agent safeguards plan</td><td>Sections 07, 08</td></tr>
     <tr><td>Reflection</td><td>Section 10</td></tr>
-    <tr><td>Public repository link</td><td class="mono">github.com/&lt;account&gt;/practice13-smart-campus</td></tr>
+    <tr><td>Public repository link</td><td class="mono">github.com/Yersaiyn01/practice13-smart-campus</td></tr>
   </table>
 </section>
 </body></html>
