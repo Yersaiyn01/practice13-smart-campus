@@ -1,0 +1,16 @@
+Branch: fix/duration-feedback   HEAD: f71a8151dadfd86c7557d3b37a6d6bd20a1aadbe
+$ python3 -m unittest -v test_final.py test_duration_feedback.py test_ui.py
+test_0_minutes_still_unavailable (test_duration_feedback.DurationFeedback.test_0_minutes_still_unavailable) ... ok
+test_120_minutes_still_available (test_duration_feedback.DurationFeedback.test_120_minutes_still_available) ... ok
+test_121_minutes_decision_still_rejected (test_duration_feedback.DurationFeedback.test_121_minutes_decision_still_rejected) ... ok
+test_121_minutes_gets_specific_message (test_duration_feedback.DurationFeedback.test_121_minutes_gets_specific_message) ... ok
+test_bookings_unchanged (test_duration_feedback.DurationFeedback.test_bookings_unchanged) ... ok
+test_long_request_on_blocked_room_is_never_available (test_duration_feedback.DurationFeedback.test_long_request_on_blocked_room_is_never_available) ... ok
+test_overlap_blocked_adjacent_unchanged (test_duration_feedback.DurationFeedback.test_overlap_blocked_adjacent_unchanged) ... ok
+test_switch_empty_and_recovery (test_ui.UIIntegration.test_switch_empty_and_recovery) ... ok
+Ran 58 tests in 0.200s
+OK
+$ cd initial && python3 -m unittest -v test_booking.py
+Ran 4 tests in 0.000s
+
+OK
