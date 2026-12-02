@@ -52,6 +52,8 @@ ul{margin:0 0 2.5mm;padding-left:5mm} li{margin:.6mm 0}
 .kpi{border:1px solid var(--line);border-radius:2mm;padding:2.5mm 3mm}
 .kpi .v{font-size:16pt;font-weight:600;font-variant-numeric:tabular-nums}
 .kpi .k{font-size:8pt;color:var(--muted)}
+.fig{margin:0;break-inside:avoid}.fig img{width:100%;border:1px solid var(--line);border-radius:1.5mm;display:block}.fig figcaption{font-size:8pt;color:var(--muted);margin-top:1mm}
+.gh .fig img{height:98mm;object-fit:cover;object-position:top}
 </style></head><body>
 
 <!-- COVER -->
@@ -236,10 +238,10 @@ Ran 7 tests — FAILED (failures=1)</pre>
     <div><div class="lbl">Before · main 89e09a9</div><div class="msg before">Unavailable — start must be after 09:00, duration 1–120 minutes, room unblocked, with no overlap.</div></div>
     <div><div class="lbl">After · fix/duration-feedback f71a815</div><div class="msg after">Too long: 121 minutes requested. Bookings can be at most 120 minutes (2 hours) — choose an end time no later than 14:00.</div></div>
   </div>
-  <p class="muted" style="margin-top:2mm">The text in both cards is the exact output of <code>CampusController.result()</code> (docs/evidence/02 and 05). The GUI screenshots below come from running <code>python3 app.py</code> on each commit.</p>
+  <p class="muted" style="margin-top:2mm">The text in both cards is the exact output of <code>CampusController.result()</code> (docs/evidence/02 and 05). The GUI screenshots below were captured from <code>python3 app.py</code> on each commit (room A101, Start 12:00, End 14:01).</p>
   <div class="grid2" style="margin-top:2mm">
-    <div class="shot">GUI screenshot — before<br>(paste: main, Start 12:00, End 14:01)</div>
-    <div class="shot">GUI screenshot — after<br>(paste: fix/duration-feedback, Start 12:00, End 14:01)</div>
+    <figure class="fig"><img src="../screenshots/gui-before-main.png"><figcaption>Before · main — generic “Unavailable” message</figcaption></figure>
+    <figure class="fig"><img src="../screenshots/gui-after-fix.png"><figcaption>After · fix/duration-feedback — specific “Too long” message</figcaption></figure>
   </div>
 </section>
 
@@ -341,5 +343,24 @@ Ran 7 tests — FAILED (failures=1)</pre>
     <tr><td>Reflection</td><td>Section 10</td></tr>
     <tr><td>Public repository link</td><td class="mono">github.com/Yersaiyn01/practice13-smart-campus</td></tr>
   </table>
+</section>
+
+<section class="page gh">
+  <h2><span class="n">A</span>Appendix — GitHub screenshots</h2>
+  <p class="muted">Captured from the public repository github.com/Yersaiyn01/practice13-smart-campus on 2 December 2026.</p>
+  <div class="grid2">
+    <figure class="fig"><img src="../screenshots/github-issue1.png"><figcaption>Issue #1 — labels bug, ux, AC6; acceptance criteria</figcaption></figure>
+    <figure class="fig"><img src="../screenshots/github-issue2.png"><figcaption>Issue #2 — labels test, AC2</figcaption></figure>
+    <figure class="fig"><img src="../screenshots/github-pr.png"><figcaption>PR #3 — description, before/after, commits</figcaption></figure>
+    <figure class="fig"><img src="../screenshots/github-pr-files.png"><figcaption>PR #3 — files changed</figcaption></figure>
+  </div>
+</section>
+<section class="page gh">
+  <h2><span class="n">A</span>Appendix — GitHub screenshots (cont.)</h2>
+  <div class="grid2">
+    <figure class="fig"><img src="../screenshots/github-repo.png"><figcaption>Repository main page</figcaption></figure>
+    <figure class="fig"><img src="../screenshots/github-commits.png"><figcaption>Commits on fix/duration-feedback</figcaption></figure>
+    <figure class="fig"><img src="../screenshots/github-issues.png"><figcaption>Open issues list</figcaption></figure>
+  </div>
 </section>
 </body></html>
